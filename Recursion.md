@@ -55,4 +55,18 @@ Above code prints following output.
 
 Lets see ho the recursion works.
 
-1. Our set = `[1,2,3]`
+1. Variables
+    set = [1,2,3]
+    set.size() = 3
+2. The code calls 
+  + `getSubsets(set, 0)`   --- a (Let's call it a)    
+    Since `index = 0`, `allsubsets` does not get initialized. It enters the `else` part of the code.
+     There `allsets =  getSubsets(set, 1)` gets executed.
+  + `allsets = getSubsets(set, 1)`   --- b  
+    It again gets stuck at `allsets = getSubsets(set, 2)`
+  + `allsets = getSubsets(set, 2)`    --- c  
+    It again gets stuck at `allsets = getSubsets(set, 3)`
+
+3. Lets process `c`.
+`getSubsets(set,3)` executes the if part because `set.size()` which is 3 equals to `index` which is 3 as well.
+ 

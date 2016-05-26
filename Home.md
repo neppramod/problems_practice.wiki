@@ -1,2 +1,2 @@
 #Disucssion about some problems #
-[[Recursion|recursion]]
+[[Recursion|Recursion]]

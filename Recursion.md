@@ -1,4 +1,4 @@
-# Recursion on set of numbers (From CTCI 8.4) #
+## Recursion on set of numbers (From CTCI 8.4) #
 
 ### Write a method to return all subsets of a set ###
 

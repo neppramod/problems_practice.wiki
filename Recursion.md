@@ -71,7 +71,7 @@ Lets see ho the recursion works.
 `getSubsets(set,3)` executes the `if` part because `set.size()` which is 3 equals to `index` which is 3 as well. The code now enters the `if` part. The variable `allsets` finally gets initialized. It is a set of set. A new empty array list of integer is added to allsets.
     `allsets = [{}]`
 
-The `else` part of the code does not get executed (obviously), i.e., the code returns the value of `allsets = [{}]`. The code jump backs to `c` i.e., `allsets = getSubsets(set, 2) = [{}]`. Since `allsets` finally got a value, the rest of the code gets executed (i.e., rest of the else part).
+The `else` part of the code does not get executed (obviously), i.e., the code returns the value of `allsets = [{}]`. The code jump backs to `c` i.e., `allsets = getSubsets(set, 2) = [{}]`. In other words, the stack getSubsets(set,3) completes and pops, and the caller getSubsets(set,2) gets executed. Since `allsets` finally got a value, the rest of the code gets executed (i.e., rest of the else part).
 
 First the item at index 2 is retrieved using `item = set.get(index)`. As you can see `index` never goes above `2`. This means the code won't throw index out of bound exception.
 

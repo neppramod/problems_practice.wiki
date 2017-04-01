@@ -2,7 +2,7 @@
 * [[Java Util|Java Util]]
 
 # Disucssion about some algorithms
-* [[Recursion|Recursion]] using subset problem
+* [[Recursion|Recursion]] using subset problem (Combination)
 
     1.  Create a list only once, by making index reach to size of list
     2.  Recursively get the global list and loop through it and add current item to each items of the list to create a new list

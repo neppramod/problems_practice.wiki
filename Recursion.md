@@ -19,17 +19,23 @@ Here is the code
 			ArrayList<ArrayList<Integer>> allsets;
 			
 			if (index == set.size()) {
+                                // initialize only once
 				allsets = new ArrayList<>();
 				allsets.add(new ArrayList<Integer>());
 			} else {
 				allsets = getSubsets(set, index + 1);
 				int item = set.get(index);
 				
+                                // collect everything in this loop and add it to global list
 				ArrayList<ArrayList<Integer>> moreset = new ArrayList<>();
 
+                                // loop through global list and add all items found in this loop to global list
 				for (ArrayList<Integer> subset : allsets) {
 					ArrayList<Integer> newset = new ArrayList<>();
 					newset.addAll(subset);
+
+                                        // add just one item to all variations of global list (thus combination)
+                                        // Combination Order Does not Matter (Therefore, once we have a set, we move on)
 					newset.add(item);
 					moreset.add(newset);
 				}

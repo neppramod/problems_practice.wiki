@@ -1,13 +1,13 @@
 # Java Snippets
 * [[Java Util|Java Util]]
 
+# Disucssion about some algorithms
+* [[Recursion|Recursion]] using subset problem
+
     1.  Create a list only once, by making index reach to size of list
     2.  Recursively get the global list and loop through it and add current item to each items of the list to create a new list
     3.  Add the newely created list back to global list and return to the previous caller
 
-
-# Disucssion about some algorithms
-* [[Recursion|Recursion]] using subset problem
 * [[Another Recursion Solution using Permutation|https://github.com/neppramod/problems_practice/blob/master/competitive_programming_3/01/1.2.3/07/Solution.java]]
 
     1.  Start with full list and empty prefix

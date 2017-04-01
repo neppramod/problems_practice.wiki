@@ -2,6 +2,10 @@
 
 ### Write a method to return all subsets of a set ###
 
+   1. Create a list only once, by making index reach to size of list
+   2. Recursively get the global list and loop through it and add current item to each items of the list to create a new list
+   3. Add the newely created list back to global list and return to the previous caller
+
 Here is the code
 
 	import java.util.*;

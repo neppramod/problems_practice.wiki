@@ -1,4 +1,3 @@
-## SortedSet
 * Given n random integers print the distinct integers in sorted order
 
         int N = 10;

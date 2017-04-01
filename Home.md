@@ -1,5 +1,5 @@
 # Java Snippets
-## [[Java Util|Java Util]]
+* [[Java Util|Java Util]]
 
 # Disucssion about some algorithms
-[[Recursion|Recursion]] using subset problem
+* [[Recursion|Recursion]] using subset problem

@@ -4,3 +4,8 @@
 # Disucssion about some algorithms
 * [[Recursion|Recursion]] using subset problem
 * [[Another Recursion Solution using Permutation|https://github.com/neppramod/problems_practice/blob/master/competitive_programming_3/01/1.2.3/07/Solution.java]]
+
+    1.  Start with full list and empty prefix
+    2.  When the list becomes empty prefix is full (same size as original list), print the prefix  (Ordering matters)
+    3.  At each stack frame (when the list is not empty), loop through each item of the list, create a new list without the current item in the list, but attach current item to suffix of prefix
+

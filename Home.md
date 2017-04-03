@@ -18,5 +18,5 @@
     2.  When the list becomes empty prefix is full (same size as original list), print the prefix  (Ordering matters)
     3.  At each stack frame (when the list is not empty), loop through each item of the list, create a new list without the current item in the list, but attach current item to suffix of prefix
 
-* [[Another algorithm discussion for recursion|https://github.com/c4cheats/Competitive-Programming/wiki/Permutations-and-combinations]]
+* [[Another permutation/combination discussion|https://github.com/c4cheats/Competitive-Programming/wiki/Permutations-and-combinations]]
 
